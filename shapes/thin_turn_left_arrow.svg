@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="512"
+   height="220"
+   viewBox="0 0 135.46666 58.208397"
+   version="1.1"
+   id="svg12931"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs12928" />
+  <g
+     id="layer1">
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1.80754px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 46.645474,10.038793 C 75.073402,9.9358569 103.49955,9.8329272 117.68556,9.8075909 c 14.18601,-0.025336 14.13542,0.025217 14.1096,0.2320491 -0.0258,0.206833 -0.0258,0.567476 0.20597,5.125063 0.23179,4.557587 0.69524,13.311821 0.92693,17.688108 0.23168,4.376287 0.23168,4.376287 -21.34532,4.298976 C 90.005733,37.074476 46.853231,36.91986 3.6972313,36.765231"
+       id="path1096" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1.80754px;stroke-linecap:round;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 21.000147,28.423078 c -1.440268,0.102813 -2.882138,0.20574 -5.766583,1.595995 -2.884444,1.390255 -7.2100928,4.067921 -11.5363327,6.745953"
+       id="path1190" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1.80754px;stroke-linecap:round;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 20.845657,50.206161 C 19.148355,49.074642 17.448976,47.941737 15.260271,46.26819 13.071567,44.594643 10.393789,42.380323 8.3853889,40.706588 6.3769887,39.032853 5.0380775,37.899758 3.6972313,36.765026"
+       id="path1231" />
+  </g>
+</svg>

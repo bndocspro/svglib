@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="512"
+   height="330"
+   viewBox="0 0 135.46666 87.312503"
+   version="1.1"
+   id="svg68667"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs68664" />
+  <g
+     id="layer1">
+    <rect
+       style="fill:#002b7f;fill-opacity:1;stroke:none;stroke-width:1.06494;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       id="rect136052-8"
+       width="126.02814"
+       height="28.941835"
+       x="5.470181"
+       y="44.769539" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       id="path138488"
+       transform="matrix(0.1017908,-0.04140577,0.04219284,0.10351204,-48.531502,224.3386)"
+       d="m 1400.5421,-1035.2696 -47.1246,-17.5284 10.1468,52.3021 -32.0468,-38.7424 -17.3637,50.3684 -8.3822,-49.5753 -40.2215,34.9385 17.5285,-47.1246 -52.3022,10.1468 38.7424,-32.0469 -50.3684,-17.3636 49.5754,-8.3822 -34.9385,-40.2215 47.1246,17.5284 -10.1469,-52.3021 32.0469,38.7424 17.3636,-50.3684 8.3822,49.5753 40.2216,-34.9385 -17.5285,47.1246 52.3021,-10.1468 -38.7424,32.0469 50.3684,17.3636 -49.5753,8.3822 z" />
+    <rect
+       style="fill:#002b7f;fill-opacity:1;stroke:none;stroke-width:1.06585;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       id="rect136052"
+       width="125.91736"
+       height="29.017111"
+       x="5.5207181"
+       y="10.603206" />
+    <rect
+       style="fill:#ffc61e;fill-opacity:1;stroke:none;stroke-width:0.447177;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       id="rect136052-6"
+       width="125.912"
+       height="5.1078444"
+       x="5.5207181"
+       y="39.634338" />
+  </g>
+</svg>

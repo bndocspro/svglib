@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   id="svg16563"
+   version="1.1"
+   viewBox="0 0 135.46666 135.46667"
+   height="512"
+   width="512">
+  <defs
+     id="defs16557">
+    <radialGradient
+       r="20.120857"
+       fy="41.39183"
+       fx="43.883518"
+       cy="41.39183"
+       cx="43.883518"
+       gradientTransform="matrix(6.4940851,0.74180248,-0.76672911,6.7123048,-185.62494,-81.333672)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient15863"
+       xlink:href="#linearGradient9090" />
+    <linearGradient
+       id="linearGradient9090">
+      <stop
+         id="stop9086"
+         offset="0"
+         style="stop-color:#f44236;stop-opacity:1;" />
+      <stop
+         id="stop9088"
+         offset="1"
+         style="stop-color:#f44236;stop-opacity:0;" />
+    </linearGradient>
+  </defs>
+  <metadata
+     id="metadata16560">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     transform="translate(0,-161.53332)"
+     id="layer1">
+    <circle
+       r="42.857288"
+       cy="229.05402"
+       cx="67.622063"
+       id="circle15861"
+       style="opacity:1;fill:url(#radialGradient15863);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:28.06041336;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke" />
+    <path
+       d="m 66.785195,164.16852 5.750168,9.95959 5.750169,9.95958 -11.500338,0 -11.500338,0 5.75017,-9.95958 z"
+       id="path16509"
+       style="opacity:1;fill:#f7c85c;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:8.31656933;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke" />
+    <path
+       transform="matrix(1.4176935,0.86991838,-0.86991838,1.4176935,-506.07872,-763.64565)"
+       style="opacity:1;fill:#f7c85c;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
+       id="path16511"
+       d="m 605.5484,289.14982 3.45706,5.98779 3.45705,5.9878 -6.91411,0 -6.91411,0 3.45706,-5.9878 z" />
+    <path
+       d="m 605.5484,289.14982 3.45706,5.98779 3.45705,5.9878 -6.91411,0 -6.91411,0 3.45706,-5.9878 z"
+       id="path16513"
+       style="opacity:1;fill:#f7c85c;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
+       transform="matrix(0.84236369,1.4342371,-1.4342371,0.84236369,28.878771,-915.39656)" />
+    <path
+       transform="matrix(1.4669904,-0.78393381,0.78393381,1.4669904,-1002.4916,268.51998)"
+       style="opacity:1;fill:#f7c85c;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
+       id="path16515"
+       d="m 605.5484,289.14982 3.45706,5.98779 3.45705,5.9878 -6.91411,0 -6.91411,0 3.45706,-5.9878 z" />
+    <path
+       d="m 605.5484,289.14982 3.45706,5.98779 3.45705,5.9878 -6.91411,0 -6.91411,0 3.45706,-5.9878 z"
+       id="path16517"
+       style="opacity:1;fill:#f7c85c;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
+       transform="matrix(1.6633064,0.00499274,-0.00499274,1.6633064,-893.77958,-241.13094)" />
+    <path
+       transform="matrix(1.4497992,0.81528843,-0.81528843,1.4497992,-543.16095,-649.78727)"
+       style="opacity:1;fill:#f7c85c;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
+       id="path16519"
+       d="m 605.5484,289.14982 3.45706,5.98779 3.45705,5.9878 -6.91411,0 -6.91411,0 3.45706,-5.9878 z" />
+    <path
+       d="m 605.5484,289.14982 3.45706,5.98779 3.45705,5.9878 -6.91411,0 -6.91411,0 3.45706,-5.9878 z"
+       id="path16521"
+       style="opacity:1;fill:#f7c85c;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
+       transform="matrix(0.80110318,1.4576853,-1.4576853,0.80110318,14.390345,-839.4942)" />
+    <path
+       transform="matrix(-0.00214656,1.6633125,-1.6633125,-0.00214656,535.88778,-732.45426)"
+       style="opacity:1;fill:#f7c85c;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
+       id="path16523"
+       d="m 605.5484,289.14982 3.45706,5.98779 3.45705,5.9878 -6.91411,0 -6.91411,0 3.45706,-5.9878 z" />
+    <path
+       d="m 605.5484,289.14982 3.45706,5.98779 3.45705,5.9878 -6.91411,0 -6.91411,0 3.45706,-5.9878 z"
+       id="path16525"
+       style="opacity:1;fill:#f7c85c;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
+       transform="matrix(-0.81841287,1.4480378,-1.4480378,-0.81841287,947.85287,-380.09423)" />
+    <path
+       d="m 605.5484,289.14982 3.45706,5.98779 3.45705,5.9878 -6.91411,0 -6.91411,0 3.45706,-5.9878 z"
+       id="path16529"
+       style="opacity:1;fill:#f7c85c;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
+       transform="matrix(-1.6631578,0.02278896,-0.02278896,-1.6631578,1036.2485,683.09198)" />
+    <path
+       transform="matrix(-1.377023,-0.77206553,0.77206553,-1.377023,645.38039,1060.6857)"
+       style="opacity:1;fill:#f7c85c;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
+       id="path16531"
+       d="m 605.5484,289.14982 3.45706,5.98779 3.45705,5.9878 -6.91411,0 -6.91411,0 3.45706,-5.9878 z" />
+    <path
+       d="m 605.5484,289.14982 3.45706,5.98779 3.45705,5.9878 -6.91411,0 -6.91411,0 3.45706,-5.9878 z"
+       id="path17144"
+       style="opacity:1;fill:#f7c85c;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
+       transform="matrix(-1.446194,0.82166659,-0.82166659,-1.446194,1135.2071,160.91378)" />
+  </g>
+</svg>

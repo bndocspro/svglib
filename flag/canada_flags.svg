@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="512"
+   height="340"
+   viewBox="0 0 135.46666 89.958339"
+   version="1.1"
+   id="svg108837"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs108834" />
+  <g
+     id="layer1">
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.0317216;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="M 4.8957348,10.317707 132.38965,10.713035 132.19195,74.756469 4.6980918,74.361141 Z"
+       id="path105046" />
+    <path
+       style="fill:#ff0000;fill-opacity:1;stroke:none;stroke-width:0.187906px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 55.53234,58.195306 11.892452,-1.824598 1.009737,0.798257 -0.785357,13.000291 2.019472,-0.114042 -0.448758,-12.772213 0.897516,-1.140371 11.780289,1.938634 -1.009735,-3.535167 v -1.140371 l 12.341277,-10.263387 -3.253648,-1.368461 2.356066,-9.123004 -7.180312,1.93864 -1.009736,-0.228078 -1.121952,-3.87728 -5.497438,6.500142 -0.897637,0.79827 -0.448698,-0.79827 2.131691,-14.140662 -3.814564,2.39479 -1.121956,-0.342113 -4.712142,-9.008974 -4.263383,8.66686 -1.234054,0.684227 -4.151164,-2.280754 0.785357,4.105353 1.682873,8.894933 0.224379,1.48249 -1.121895,0.114042 -0.897576,-0.684228 -5.721818,-6.842256 -0.448758,3.877275 -0.560978,0.912305 h -0.448758 l -7.51697,-1.824604 2.46829,7.982633 0.560978,0.342113 -0.560978,0.684228 -3.590186,1.482497 13.238788,10.377429 z"
+       id="path1251-0" />
+    <path
+       style="fill:#ff0000;fill-opacity:1;stroke:none;stroke-width:0.223011px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 132.13662,10.768869 -32.306339,0.0757 v 63.812066 l 32.306339,0.04412 z"
+       id="path1216-2" />
+    <path
+       style="fill:#ff0000;fill-opacity:1;stroke:none;stroke-width:0.223011px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 37.020014,10.51963 -32.3063362,0.0757 v 63.812065 l 32.3063362,0.04412 z"
+       id="path1216" />
+  </g>
+</svg>

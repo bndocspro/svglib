@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="512"
+   height="320"
+   viewBox="0 0 135.46666 84.666669"
+   version="1.1"
+   id="svg5843"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs5840" />
+  <g
+     id="layer1">
+    <rect
+       style="fill:#007a3d;fill-opacity:1;stroke-width:0.175785;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
+       id="rect1232-7-1-1-8-5"
+       width="124.93436"
+       height="20.770685"
+       x="-129.13052"
+       y="-73.236359"
+       transform="matrix(-0.9999997,7.6980113e-4,-0.00314852,-0.99999504,0,0)" />
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.0312671;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;paint-order:stroke fill markers"
+       id="rect1256-75-6-1-54-2"
+       width="124.73154"
+       height="20.813019"
+       x="-128.94357"
+       y="-52.45776"
+       transform="matrix(-0.99999969,7.8691591e-4,-0.00308003,-0.99999526,0,0)" />
+    <rect
+       style="fill:#000000;fill-opacity:1;stroke-width:0.175154;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
+       id="rect1256-2-1-6-8-9-8"
+       width="124.26366"
+       height="20.671486"
+       x="-129.07513"
+       y="-31.594446"
+       transform="matrix(-0.99999969,7.8451165e-4,-0.00308947,-0.99999523,0,0)" />
+    <path
+       style="fill:#ce1126;fill-opacity:1;stroke:none;stroke-width:0.156336px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 4.1082065,10.924012 3.9162313,73.492932 66.677095,42.016544 Z"
+       id="path2009" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
+       id="path1032"
+       transform="matrix(0.0248814,0.01120562,-0.01120562,0.0248814,18.640353,22.238897)"
+       d="m 625.87525,640.03073 -98.5452,-35.99985 -38.28215,97.68123 -33.29611,-99.49129 -100.23879,30.97306 57.02564,-88.06374 -86.71358,-59.05845 104.40591,-10.32241 -7.89127,-104.61775 73.1664,75.1919 76.87332,-71.39774 -13.16889,104.08519 103.75073,15.58622 -89.58774,54.60019 z" />
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="512"
+   height="350"
+   viewBox="0 0 135.46666 92.604169"
+   version="1.1"
+   id="svg40476"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs40473" />
+  <g
+     id="layer1">
+    <rect
+       style="fill:#000000;fill-opacity:1;stroke-width:0.187847;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
+       id="rect1232-7-1-1-9-6-0"
+       width="115.44537"
+       height="25.668472"
+       x="-122.22225"
+       y="-84.85614"
+       transform="matrix(-0.99999988,4.9132891e-4,-0.00112354,-0.99999937,0,0)" />
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.0288542;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;paint-order:stroke fill markers"
+       id="rect1256-75-6-1-7-8"
+       width="115.43295"
+       height="25.434158"
+       x="-122.21063"
+       y="-59.043743"
+       transform="matrix(-0.99999988,4.9590513e-4,-0.00111317,-0.99999938,0,0)" />
+    <rect
+       style="fill:#ce1126;fill-opacity:1;stroke-width:0.187841;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
+       id="rect1256-2-1-6-8-3-2"
+       width="115.4459"
+       height="25.590504"
+       x="-122.23428"
+       y="-33.468781"
+       transform="matrix(-0.99999988,4.9889747e-4,-0.0011065,-0.99999939,0,0)" />
+  </g>
+</svg>

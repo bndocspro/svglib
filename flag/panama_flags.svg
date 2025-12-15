@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="512"
+   height="420"
+   viewBox="0 0 135.46666 111.125"
+   version="1.1"
+   id="svg8644"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs8641" />
+  <g
+     id="layer1">
+    <rect
+       style="fill:#005293;fill-opacity:1;stroke:none;stroke-width:0.694637;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
+       id="rect4468-8-6-3-0-1"
+       width="62.388691"
+       height="41.095043"
+       x="7.647717"
+       y="53.95977" />
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.0309114;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;paint-order:stroke fill markers"
+       id="rect4468-0-3-6"
+       width="62.745815"
+       height="40.837757"
+       x="7.6420116"
+       y="12.938506" />
+    <path
+       style="fill:#005293;fill-opacity:1;stroke:none;stroke-width:0.101244;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;paint-order:stroke fill markers"
+       id="path68643-9-5-6-6-0"
+       d="m 38.602081,22.960788 2.653563,7.184533 7.61184,-0.08335 -5.965526,4.757268 2.434975,7.262517 -6.340609,-4.244325 -6.107008,4.5718 2.04821,-7.380048 -6.209234,-4.436978 7.605646,-0.317018 z" />
+    <rect
+       style="fill:#d21034;fill-opacity:1;stroke:none;stroke-width:0.690741;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
+       id="rect4468-0-3-7-4"
+       width="61.621689"
+       height="41.142353"
+       x="70.081429"
+       y="12.807086" />
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.0309114;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;paint-order:stroke fill markers"
+       id="rect4468-8-6-3-0-1-9"
+       width="61.625771"
+       height="40.865692"
+       x="70.359818"
+       y="54.116699" />
+    <path
+       style="fill:#d21034;fill-opacity:1;stroke:none;stroke-width:0.101244;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;paint-order:stroke fill markers"
+       id="path68643-9-5-6-6-0-1"
+       d="m 100.6027,63.513893 2.65358,7.184533 7.61183,-0.08335 -5.96552,4.757267 2.43497,7.262512 -6.3406,-4.24432 -6.107015,4.571795 2.048204,-7.380042 -6.209228,-4.436978 7.605644,-0.317019 z" />
+  </g>
+</svg>

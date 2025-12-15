@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   id="svg16574"
+   version="1.1"
+   viewBox="0 0 135.46666 135.46667"
+   height="512"
+   width="512">
+  <defs
+     id="defs16568" />
+  <metadata
+     id="metadata16571">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     transform="translate(0,-161.53332)"
+     id="layer1">
+    <circle
+       r="55.255653"
+       cy="229.15327"
+       cx="67.090775"
+       id="path16554"
+       style="opacity:1;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.72570878;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke" />
+    <ellipse
+       ry="12.346269"
+       rx="4.5708165"
+       cy="213.31212"
+       cx="54.204079"
+       id="path16556"
+       style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.65543634;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke" />
+    <ellipse
+       ry="12.440722"
+       rx="4.2117028"
+       cy="214.73761"
+       cx="82.130913"
+       id="path16558"
+       style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.72570878;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke" />
+    <path
+       transform="matrix(2.7428366,0,0,2.7428366,-27.567749,-321.65321)"
+       id="path16564"
+       d="m 23.8125,203.0729 c 0.771668,1.05514 1.543368,2.11032 2.567119,3.11044 1.023752,1.00012 2.299371,1.94502 3.575097,2.54348 1.275727,0.59846 2.551439,0.85046 3.897911,0.8898 1.346471,0.0393 2.764108,-0.13392 3.874344,-0.38591 1.110235,-0.252 1.913601,-0.5828 2.807493,-1.06858 0.893892,-0.48578 1.893672,-1.13643 2.728244,-1.78994 0.834572,-0.65352 1.511986,-1.31518 2.188927,-1.97638"
+       style="fill:none;stroke:#000000;stroke-width:0.79374999;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+  </g>
+</svg>

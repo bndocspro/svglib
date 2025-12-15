@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="512"
+   height="420"
+   viewBox="0 0 135.46666 111.125"
+   version="1.1"
+   id="svg63533"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs63530" />
+  <g
+     id="layer1">
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.0301418;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="M 7.0507417,16.072655 H 128.31283 V 96.647243 H 7.0507417 Z"
+       id="path2103" />
+    <path
+       style="fill:#007a4d;fill-opacity:1;stroke:none;stroke-width:0.150708px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 7.6675127,96.236299 21.974231,96.571364 70.225339,64.247419 128.28213,64.390482 128.26219,48.381009 70.021818,48.340509 49.771133,34.969167 21.729413,16.194756 7.1529293,15.74574 7.2601864,96.236284"
+       id="path2107" />
+    <path
+       style="fill:#ffb612;fill-opacity:1;stroke:none;stroke-width:0.150708px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 7.2822302,25.886298 53.346787,56.39219 7.1189807,87.79419 Z"
+       id="path2334" />
+    <path
+       style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.150708px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 7.0026668,30.113326 46.132708,56.274686 6.8596384,81.824675 Z"
+       id="path2336" />
+    <path
+       style="fill:#002395;fill-opacity:1;stroke:none;stroke-width:0.150708px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 32.312777,96.207727 39.482457,-26.349093 56.344146,-0.02022 -0.18193,26.686122 -59.105264,-0.09275 H 31.762138"
+       id="path2105" />
+    <path
+       style="fill:#de3831;fill-opacity:1;stroke:none;stroke-width:0.150946;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="M 31.852192,16.16279 71.802867,42.919463 127.92299,42.695443 128.3306,16.54478 31.606236,16.16279"
+       id="path2109" />
+  </g>
+</svg>

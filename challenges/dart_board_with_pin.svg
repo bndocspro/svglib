@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg width="1e3" height="1e3" version="1.1" viewBox="0 0 264.58 264.58" xmlns="http://www.w3.org/2000/svg">
+ <g transform="matrix(5.2986 0 0 5.2986 -518.11 -526.1)" stroke="#000" stroke-linecap="round">
+  <g>
+   <g stroke-linejoin="bevel">
+    <ellipse cx="118.93" cy="128.46" rx="20.084" ry="20.276" fill="#6200ed" stroke-width=".52917" style="paint-order:stroke fill markers"/>
+    <g stroke-width=".13229">
+     <ellipse cx="118.83" cy="128.65" rx="15.853" ry="16.044" fill="#fff" style="paint-order:stroke fill markers"/>
+     <ellipse cx="118.78" cy="128.56" rx="11.147" ry="11.003" fill="#6200ed" style="paint-order:stroke fill markers"/>
+     <ellipse cx="118.88" cy="128.6" rx="6.7706" ry="7.0581" fill="#fff" style="paint-order:stroke fill markers"/>
+     <ellipse cx="118.93" cy="128.5" rx="2.6352" ry="2.5789" fill="#6200ed" style="paint-order:stroke fill markers"/>
+    </g>
+   </g>
+   <path d="m143.6 104.92c0.77159 0.0139 2.3145 0.0417 3.1068 0.0556s0.83402 0.0139 0.62537 0.22935c-0.20866 0.21546-0.66735 0.64635-1.3971 1.3483-0.72977 0.70197-1.7306 1.675-2.3004 2.2031-0.56987 0.52818-0.70886 0.61158-1.7235 0.86873-1.0147 0.25716-2.905 0.68805-3.9336 0.88272-1.0286 0.19466-1.1954 0.15296-1.2511-7e-3 -0.0558-0.1598-1.8e-4 -0.43778 0.22222-1.39s0.6116-2.5784 0.8479-3.4681c0.23631-0.88966 0.3197-1.0425 1.0773-1.8558 0.75759-0.81321 2.1893-2.2866 2.9051-3.0092 0.71586-0.72266 0.71586-0.69486 0.70891-0.0485-7e-3 0.64635-0.0208 1.9112 0.0348 2.7105 0.0557 0.79928 0.18076 1.1329 0.24325 1.2995 0.0625 0.16664 0.0625 0.16663 0.83408 0.18053z" fill="#6200ed" stroke-width=".13229"/>
+  </g>
+  <path d="m118.81 128.76c9.0489-9.0628 18.098-18.126 27.147-27.189" fill="none" stroke-width=".79375"/>
+ </g>
+</svg>

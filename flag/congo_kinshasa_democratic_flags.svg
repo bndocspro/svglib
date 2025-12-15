@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="512"
+   height="450"
+   viewBox="0 0 135.46666 119.0625"
+   version="1.1"
+   id="svg147544"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs147541" />
+  <g
+     id="layer1">
+    <path
+       style="fill:#007fff;fill-opacity:1;stroke:none;stroke-width:0.155699px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 6.6053091,85.582431 6.5456975,15.646125 123.55687,15.488474 6.6053091,85.582431 v 0"
+       id="path137923" />
+    <path
+       style="fill:#f7d618;fill-opacity:1;stroke:none;stroke-width:0.180016;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;paint-order:stroke fill markers"
+       id="path68643-9-5-6-7-8-0-3-5-04-7"
+       d="m 29.266428,20.668001 4.241449,13.071839 13.377608,0.301531 -10.758038,8.19861 3.852472,13.198477 L 29.08877,47.435221 18.092402,55.291694 22.123179,42.147003 11.47389,33.804454 24.854087,33.682935 Z" />
+    <path
+       style="fill:#007fff;fill-opacity:1;stroke:none;stroke-width:0.155699px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 14.015665,109.08441 131.50469,38.808912 131.10499,109.06535 Z"
+       id="path137633" />
+    <path
+       style="fill:#f7d618;fill-opacity:1;stroke:none;stroke-width:0.155699px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 6.5456975,109.06558 7.4699675,0.0189 L 131.50469,38.809148 131.14154,34.087566 6.5456975,109.06535 v 0"
+       id="path137635" />
+    <path
+       style="fill:#ce1021;fill-opacity:1;stroke:none;stroke-width:0.155699px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 6.5456975,109.06535 131.14154,34.087566 131.10505,15.646125 6.3889295,90.562408 6.5457568,109.06535 v 0"
+       id="path137639" />
+    <path
+       style="fill:#f7d618;fill-opacity:1;stroke:none;stroke-width:0.155699px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 6.6053091,85.582431 6.3889295,90.562408 131.10505,15.646125 123.55687,15.488474 Z"
+       id="path137641" />
+  </g>
+</svg>
